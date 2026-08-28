@@ -1,0 +1,22 @@
+{
+  "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "version": "2.5.9",
+      "resolved": "ghcr.io/devcontainers/features/common-utils@sha256:cb0c4d3c276f157eed17935747e364178d75fee17f55c4e129966f64633deb3a",
+      "integrity": "sha256:cb0c4d3c276f157eed17935747e364178d75fee17f55c4e129966f64633deb3a"
+    },
+    "ghcr.io/guiyomh/features/vim:0": {
+      "version": "0.0.1",
+      "resolved": "ghcr.io/guiyomh/features/vim@sha256:53c64a458fe88f40862ad5f94ea3f8d7fdf46c3fb42bdaa8a6a09f7d44f182f7",
+      "integrity": "sha256:53c64a458fe88f40862ad5f94ea3f8d7fdf46c3fb42bdaa8a6a09f7d44f182f7"
+    },
+    "ghcr.io/schlich/devcontainer-features/starship:0": {
+      "version": "0.1.6",
+      "resolved": "ghcr.io/schlich/devcontainer-features/starship@sha256:30884896e8254ca61fed0180cfa03c7c9c7bd6b9cc07aa493bd034651d4ec026",
+      "integrity": "sha256:30884896e8254ca61fed0180cfa03c7c9c7bd6b9cc07aa493bd034651d4ec026",
+      "dependsOn": [
+        "ghcr.io/devcontainers/features/common-utils:2"
+      ]
+    }
+  }
+}
