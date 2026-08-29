@@ -36,7 +36,7 @@ yarn install
 ### 1. Start Convex (creates `.env.local` with `VITE_CONVEX_URL`)
 
 ```bash
-yarn dev:backend      # runs `convex dev`
+yarn dev:backend      # runs `convex dev` (local backend on port 3217)
 ```
 
 The first run prompts you to sign in (or pick an anonymous local deployment),
@@ -46,7 +46,7 @@ then provisions the deployment, writes `.env.local`, and generates
 ### 2. Start the frontend
 
 ```bash
-yarn dev:frontend     # Vite on http://localhost:5173
+yarn dev:frontend     # Vite on http://localhost:5177
 ```
 
 ### Or both at once
