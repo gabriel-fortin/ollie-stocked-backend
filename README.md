@@ -1,6 +1,6 @@
-# Stocked — example app
+# Stocked
 
-A tiny real-time inventory tracker demonstrating a full stack:
+A starter full stack:
 
 | Layer            | Tech                                   |
 | ---------------- | -------------------------------------- |
@@ -11,19 +11,15 @@ A tiny real-time inventory tracker demonstrating a full stack:
 | Styling          | Tailwind CSS v4 (`@tailwindcss/vite`)  |
 | Components       | daisyUI v5                             |
 
-Add items, bump quantities up and down, and watch every open tab update live —
-that reactivity is Convex `useQuery` subscriptions, no extra code.
-
 ## Project layout
 
 ```
 convex/
-  schema.ts        table definitions + indexes
-  items.ts         list (query), add / adjustQuantity / remove (mutations)
+  schema.ts        table definitions + indexes (currently empty)
   _generated/      created by `convex dev` — typed api + data model
 src/
   main.tsx         ConvexProvider + ConvexReactClient setup
-  App.tsx          UI: useQuery / useMutation against api.items.*
+  App.tsx          UI root
   index.css        Tailwind entry + daisyUI plugin config
 ```
 
