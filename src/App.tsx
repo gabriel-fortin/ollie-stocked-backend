@@ -1,4 +1,5 @@
-import HouseholdList from "./HouseholdList";
+import AddHousehold from "./AddHousehold"
+import HouseholdList from "./HouseholdList"
 
 export default function App() {
   return (
@@ -7,9 +8,10 @@ export default function App() {
         <h1 className="text-3xl font-bold">📦 Stocked</h1>
         <section className="space-y-2">
           <h2 className="text-xl font-semibold">Households</h2>
+          <AddHousehold />
           <HouseholdList />
         </section>
       </div>
     </div>
-  );
+  )
 }

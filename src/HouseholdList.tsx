@@ -1,30 +1,11 @@
 import useSWR from "swr"
-
-type Household = {
-  _id: string
-  _creationTime: number
-  name: string
-}
-
-const siteUrl = import.meta.env.VITE_CONVEX_SITE_URL as string | undefined
-
-async function fetcher(url: string): Promise<{ households: Household[] }> {
-  const response = await fetch(url)
-  if (!response.ok) {
-    throw new Error(`Request failed with status ${response.status}`)
-  }
-  return await response.json()
-}
+import { getHouseholdsList, householdsKey, missingSiteUrlMessage } from "./households"
 
 export default function HouseholdList() {
-  const { data, error, isLoading } = useSWR(siteUrl ? `${siteUrl}/households` : null, fetcher)
+  const { data, error, isLoading } = useSWR(householdsKey, getHouseholdsList)
 
-  if (!siteUrl) {
-    return (
-      <div className="alert alert-error">
-        Missing VITE_CONVEX_SITE_URL. Run `npx convex dev` once to create .env.local.
-      </div>
-    )
+  if (householdsKey === null) {
+    return <div className="alert alert-error">{missingSiteUrlMessage}</div>
   }
 
   if (error) {
