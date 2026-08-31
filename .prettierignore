@@ -1,0 +1,10 @@
+# Generated or vendored — not ours to format
+convex/_generated/
+.convex/
+.claude/skills/
+.agents/skills/
+.devcontainer/
+skills-lock.json
+dist/
+*.tsbuildinfo
+yarn.lock
