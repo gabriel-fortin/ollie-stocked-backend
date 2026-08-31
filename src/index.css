@@ -1,5 +1,7 @@
 @import "tailwindcss";
 
 @plugin "daisyui" {
-  themes: business --default, corporate --prefersdark;
+  themes:
+    business --default,
+    corporate --prefersdark;
 }

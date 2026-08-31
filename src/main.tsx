@@ -1,17 +1,15 @@
-import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import { ConvexProvider, ConvexReactClient } from "convex/react";
-import App from "./App.tsx";
-import "./index.css";
+import { StrictMode } from "react"
+import { createRoot } from "react-dom/client"
+import { ConvexProvider, ConvexReactClient } from "convex/react"
+import App from "./App.tsx"
+import "./index.css"
 
-const convexUrl = import.meta.env.VITE_CONVEX_URL as string | undefined;
+const convexUrl = import.meta.env.VITE_CONVEX_URL as string | undefined
 if (!convexUrl) {
-  throw new Error(
-    "Missing VITE_CONVEX_URL. Run `npx convex dev` once to create .env.local.",
-  );
+  throw new Error("Missing VITE_CONVEX_URL. Run `npx convex dev` once to create .env.local.")
 }
 
-const convex = new ConvexReactClient(convexUrl);
+const convex = new ConvexReactClient(convexUrl)
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -19,4 +17,4 @@ createRoot(document.getElementById("root")!).render(
       <App />
     </ConvexProvider>
   </StrictMode>,
-);
+)

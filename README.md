@@ -2,14 +2,14 @@
 
 A starter full stack:
 
-| Layer            | Tech                                   |
-| ---------------- | -------------------------------------- |
-| Package manager  | Yarn (classic v1)                      |
-| Build tool / dev | Vite 6                                 |
+| Layer            | Tech                                  |
+| ---------------- | ------------------------------------- |
+| Package manager  | Yarn (classic v1)                     |
+| Build tool / dev | Vite 6                                |
 | Language         | TypeScript                            |
-| Backend / DB     | Convex (reactive queries + mutations)  |
-| Styling          | Tailwind CSS v4 (`@tailwindcss/vite`)  |
-| Components       | daisyUI v5                             |
+| Backend / DB     | Convex (reactive queries + mutations) |
+| Styling          | Tailwind CSS v4 (`@tailwindcss/vite`) |
+| Components       | daisyUI v5                            |
 
 ## Project layout
 
