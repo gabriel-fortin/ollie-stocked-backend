@@ -1,5 +1,5 @@
-import AddHousehold from "./AddHousehold"
-import HouseholdList from "./HouseholdList"
+import AddHousehold from "./households/AddHousehold"
+import HouseholdList from "./households/HouseholdList"
 
 export default function App() {
   return (
