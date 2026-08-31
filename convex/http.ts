@@ -24,6 +24,8 @@ function emptyResponse(status: number) {
   return new Response(null, { status, headers: corsHeaders })
 }
 
+const HOUSEHOLD_NAME_PATTERN = /^[\da-z._-]+$/
+
 http.route({
   path: "/households",
   method: "GET",
@@ -52,8 +54,15 @@ http.route({
       return jsonResponse(400, { error: "`name` must be a non-empty string." })
     }
 
+    const trimmedName = name.trim()
+    if (!HOUSEHOLD_NAME_PATTERN.test(trimmedName)) {
+      return jsonResponse(400, {
+        error: "`name` must contain only lowercase letters, digits, `.`, `-` and `_`.",
+      })
+    }
+
     const household = await ctx.runMutation(internal.households.create, {
-      name: name.trim(),
+      name: trimmedName,
     })
     return jsonResponse(201, { household })
   }),
